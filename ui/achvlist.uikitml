@@ -1,0 +1,14 @@
+<panel>
+  <style>
+    .achv-root { flexDirection: "column"; alignItems: "center"; width: "400"; maxHeight: "500"; padding: "16"; gap: "6"; backgroundColor: "#000033cc"; borderRadius: "12" }
+    .achv-title { fontSize: "20"; color: "#ffaa00"; fontWeight: "bold"; marginBottom: "8" }
+    .achv-list { fontSize: "10"; color: "#88aacc"; whiteSpace: "pre-wrap" }
+    .achv-back { paddingTop: "8"; paddingBottom: "8"; paddingLeft: "20"; paddingRight: "20"; backgroundColor: "#222244"; borderRadius: "6"; cursor: "pointer"; marginTop: "8" }
+    .achv-back-text { fontSize: "12"; color: "#8888aa" }
+  </style>
+  <container class="achv-root">
+    <text class="achv-title">🏆 Achievements</text>
+    <text class="achv-list" id="achvListText">Loading...</text>
+    <container class="achv-back" id="achvBackBtn"><text class="achv-back-text">← Back</text></container>
+  </container>
+</panel>

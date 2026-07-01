@@ -1,0 +1,404 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "GAME OVER"
+            ],
+            "properties": {
+              "class": "go-title"
+            },
+            "dataUid": "uid-3"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Score: 0"
+            ],
+            "properties": {
+              "class": "go-score",
+              "id": "scoreText"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "High Score: 0"
+            ],
+            "properties": {
+              "class": "go-high",
+              "id": "highScoreText"
+            },
+            "dataUid": "uid-5"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Level: 1"
+            ],
+            "properties": {
+              "class": "go-stat",
+              "id": "levelText"
+            },
+            "dataUid": "uid-6"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Enemies: 0"
+            ],
+            "properties": {
+              "class": "go-stat",
+              "id": "killsText"
+            },
+            "dataUid": "uid-7"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Max Combo: 0x"
+            ],
+            "properties": {
+              "class": "go-stat",
+              "id": "comboText"
+            },
+            "dataUid": "uid-8"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Accuracy: --"
+            ],
+            "properties": {
+              "class": "go-stat",
+              "id": "accuracyText"
+            },
+            "dataUid": "uid-9"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "↩ Menu"
+                ],
+                "properties": {
+                  "class": "retry-text"
+                },
+                "dataUid": "uid-11"
+              }
+            ],
+            "properties": {
+              "class": "retry-btn",
+              "id": "retryBtn"
+            },
+            "dataUid": "uid-10"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Press Space or Enter"
+            ],
+            "properties": {
+              "class": "hint"
+            },
+            "dataUid": "uid-12"
+          }
+        ],
+        "properties": {
+          "class": "go-root"
+        },
+        "dataUid": "uid-2"
+      }
+    ],
+    "properties": {},
+    "dataUid": "uid-1"
+  },
+  "classes": {
+    "go-root": {
+      "content": {
+        "flexDirection": "\"column\"",
+        "alignItems": "\"center\"",
+        "justifyContent": "\"center\"",
+        "width": "\"380\"",
+        "padding": "\"24\"",
+        "gap": "\"10\"",
+        "backgroundColor": "\"#220000cc\"",
+        "borderRadius": "\"12\""
+      }
+    },
+    "go-title": {
+      "content": {
+        "fontSize": "\"28\"",
+        "color": "\"#ff4444\"",
+        "fontWeight": "\"bold\""
+      }
+    },
+    "go-score": {
+      "content": {
+        "fontSize": "\"22\"",
+        "color": "\"#00ffff\"",
+        "fontWeight": "\"bold\""
+      }
+    },
+    "go-stat": {
+      "content": {
+        "fontSize": "\"14\"",
+        "color": "\"#88aacc\""
+      }
+    },
+    "go-high": {
+      "content": {
+        "fontSize": "\"16\"",
+        "color": "\"#ffaa00\""
+      }
+    },
+    "retry-btn": {
+      "content": {
+        "paddingTop": "\"10\"",
+        "paddingBottom": "\"10\"",
+        "paddingLeft": "\"24\"",
+        "paddingRight": "\"24\"",
+        "backgroundColor": "\"#003366\"",
+        "borderRadius": "\"8\"",
+        "cursor": "\"pointer\"",
+        "marginTop": "\"8\""
+      }
+    },
+    "retry-text": {
+      "content": {
+        "fontSize": "\"16\"",
+        "color": "\"#00ffff\"",
+        "fontWeight": "\"bold\""
+      }
+    },
+    "hint": {
+      "content": {
+        "fontSize": "\"10\"",
+        "color": "\"#446688\"",
+        "marginTop": "\"4\""
+      }
+    }
+  },
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 22,
+        "column": 8
+      }
+    },
+    "go-root": {
+      "start": {
+        "line": 2,
+        "column": 4
+      },
+      "end": {
+        "line": 2,
+        "column": 12
+      }
+    },
+    "go-title": {
+      "start": {
+        "line": 3,
+        "column": 4
+      },
+      "end": {
+        "line": 3,
+        "column": 13
+      }
+    },
+    "go-score": {
+      "start": {
+        "line": 4,
+        "column": 4
+      },
+      "end": {
+        "line": 4,
+        "column": 13
+      }
+    },
+    "go-stat": {
+      "start": {
+        "line": 5,
+        "column": 4
+      },
+      "end": {
+        "line": 5,
+        "column": 12
+      }
+    },
+    "go-high": {
+      "start": {
+        "line": 6,
+        "column": 4
+      },
+      "end": {
+        "line": 6,
+        "column": 12
+      }
+    },
+    "retry-btn": {
+      "start": {
+        "line": 7,
+        "column": 4
+      },
+      "end": {
+        "line": 7,
+        "column": 14
+      }
+    },
+    "retry-text": {
+      "start": {
+        "line": 8,
+        "column": 4
+      },
+      "end": {
+        "line": 8,
+        "column": 15
+      }
+    },
+    "hint": {
+      "start": {
+        "line": 9,
+        "column": 4
+      },
+      "end": {
+        "line": 9,
+        "column": 9
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 11,
+        "column": 2
+      },
+      "end": {
+        "line": 21,
+        "column": 14
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 12,
+        "column": 4
+      },
+      "end": {
+        "line": 12,
+        "column": 43
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 13,
+        "column": 4
+      },
+      "end": {
+        "line": 13,
+        "column": 57
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 14,
+        "column": 4
+      },
+      "end": {
+        "line": 14,
+        "column": 65
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 15,
+        "column": 4
+      },
+      "end": {
+        "line": 15,
+        "column": 56
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 16,
+        "column": 4
+      },
+      "end": {
+        "line": 16,
+        "column": 58
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 17,
+        "column": 4
+      },
+      "end": {
+        "line": 17,
+        "column": 61
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 18,
+        "column": 4
+      },
+      "end": {
+        "line": 18,
+        "column": 63
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 19,
+        "column": 4
+      },
+      "end": {
+        "line": 19,
+        "column": 97
+      }
+    },
+    "uid-11": {
+      "start": {
+        "line": 19,
+        "column": 47
+      },
+      "end": {
+        "line": 19,
+        "column": 85
+      }
+    },
+    "uid-12": {
+      "start": {
+        "line": 20,
+        "column": 4
+      },
+      "end": {
+        "line": 20,
+        "column": 50
+      }
+    }
+  }
+}

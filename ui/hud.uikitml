@@ -1,0 +1,39 @@
+<panel>
+  <style>
+    .hud-root { flexDirection: "row"; justifyContent: "space-between"; alignItems: "flex-start"; width: "100%"; padding: "8"; gap: "12" }
+    .hud-left { flexDirection: "column"; gap: "4" }
+    .hud-right { flexDirection: "column"; alignItems: "flex-end"; gap: "4" }
+    .hud-center { flexDirection: "column"; alignItems: "center"; gap: "2" }
+    .score-text { fontSize: "22"; color: "#00ffff"; fontWeight: "bold" }
+    .level-text { fontSize: "14"; color: "#88ccff" }
+    .lives-text { fontSize: "16"; color: "#ff4444" }
+    .combo-text { fontSize: "18"; color: "#ffff00"; fontWeight: "bold" }
+    .mult-text { fontSize: "14"; color: "#ffa500" }
+    .zap-text { fontSize: "14"; color: "#ffff00" }
+    .timer-text { fontSize: "18"; color: "#ff4444"; fontWeight: "bold" }
+    .boss-text { fontSize: "14"; color: "#ff0044"; fontWeight: "bold" }
+    .buff-row { flexDirection: "row"; gap: "4" }
+    .buff-text { fontSize: "12"; color: "#44ff44" }
+  </style>
+  <container class="hud-root">
+    <container class="hud-left">
+      <text class="score-text" id="scoreText">0</text>
+      <text class="level-text" id="levelText">LVL 1</text>
+      <text class="zap-text" id="zapText">⚡2</text>
+    </container>
+    <container class="hud-center">
+      <text class="combo-text" id="comboText"></text>
+      <text class="mult-text" id="multiplierText"></text>
+      <text class="timer-text" id="timerText"></text>
+      <text class="boss-text" id="bossHPText"></text>
+    </container>
+    <container class="hud-right">
+      <text class="lives-text" id="livesText">❤️❤️❤️</text>
+      <container class="buff-row">
+        <text class="buff-text" id="shieldText"></text>
+        <text class="buff-text" id="rapidText"></text>
+        <text class="buff-text" id="multiText"></text>
+      </container>
+    </container>
+  </container>
+</panel>

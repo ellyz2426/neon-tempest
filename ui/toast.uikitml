@@ -1,0 +1,9 @@
+<panel>
+  <style>
+    .toast-root { flexDirection: "column"; alignItems: "center"; justifyContent: "center"; padding: "10"; backgroundColor: "#000033dd"; borderRadius: "8" }
+    .toast-text { fontSize: "16"; color: "#ffff00"; fontWeight: "bold" }
+  </style>
+  <container class="toast-root">
+    <text class="toast-text" id="toastText"></text>
+  </container>
+</panel>

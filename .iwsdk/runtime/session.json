@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "cf8bf063-1102-43e9-a90d-34a532a90a90",
+  "workspaceRoot": "/home/hatch/workspace/neon-tempest",
+  "pid": 6937,
+  "port": 5173,
+  "localUrl": "http://localhost:5173/",
+  "networkUrls": [
+    "http://198.19.0.2:5173/"
+  ],
+  "aiMode": "agent",
+  "aiTools": [
+    "claude"
+  ],
+  "browser": {
+    "status": "connected",
+    "connected": true,
+    "connectedClientCount": 1,
+    "lastTransitionAt": "2026-07-01T08:14:36.968Z"
+  },
+  "registeredAt": "2026-07-01T08:14:23.716Z",
+  "updatedAt": "2026-07-01T08:14:36.970Z"
+}

@@ -1,0 +1,39 @@
+<panel>
+  <style>
+    .menu-root { flexDirection: "column"; alignItems: "center"; justifyContent: "center"; width: "420"; padding: "24"; gap: "12"; backgroundColor: "#000022cc"; borderRadius: "12" }
+    .title { fontSize: "32"; color: "#00ffff"; fontWeight: "bold" }
+    .subtitle { fontSize: "14"; color: "#4488cc"; marginBottom: "8" }
+    .btn-row { flexDirection: "row"; flexWrap: "wrap"; justifyContent: "center"; gap: "8" }
+    .mode-btn { paddingTop: "8"; paddingBottom: "8"; paddingLeft: "16"; paddingRight: "16"; backgroundColor: "#003366"; borderRadius: "6"; cursor: "pointer" }
+    .mode-btn:hover { backgroundColor: "#004488" }
+    .btn-text { fontSize: "13"; color: "#00ccff"; fontWeight: "bold" }
+    .controls { fontSize: "10"; color: "#446688"; marginTop: "8" }
+    .high-score { fontSize: "14"; color: "#ffaa00" }
+    .bottom-row { flexDirection: "row"; gap: "8"; marginTop: "4" }
+    .small-btn { paddingTop: "6"; paddingBottom: "6"; paddingLeft: "12"; paddingRight: "12"; backgroundColor: "#222244"; borderRadius: "6"; cursor: "pointer" }
+    .small-text { fontSize: "11"; color: "#8888aa" }
+  </style>
+  <container class="menu-root">
+    <text class="title">⚡ NEON TEMPEST ⚡</text>
+    <text class="subtitle">Tube Shooter — Defend the Rim</text>
+    <text class="high-score" id="highScoreText">High Score: 0</text>
+    <container class="btn-row">
+      <container class="mode-btn" id="classicBtn"><text class="btn-text">1 Classic</text></container>
+      <container class="mode-btn" id="endlessBtn"><text class="btn-text">2 Endless</text></container>
+      <container class="mode-btn" id="timeBtn"><text class="btn-text">3 Time Attack</text></container>
+      <container class="mode-btn" id="zenBtn"><text class="btn-text">4 Zen</text></container>
+    </container>
+    <container class="btn-row">
+      <container class="mode-btn" id="speedBtn"><text class="btn-text">5 Speed Run</text></container>
+      <container class="mode-btn" id="dailyBtn"><text class="btn-text">6 Daily</text></container>
+      <container class="mode-btn" id="practiceBtn"><text class="btn-text">7 Practice</text></container>
+      <container class="mode-btn" id="bossBtn"><text class="btn-text">8 Boss Rush</text></container>
+    </container>
+    <container class="bottom-row">
+      <container class="small-btn" id="settingsBtn"><text class="small-text">⚙️ Settings</text></container>
+      <container class="small-btn" id="achvBtn"><text class="small-text">🏆 Achievements</text></container>
+    </container>
+    <text class="controls">←→ Move | Space Shoot | Z Zapper | T Theme | P Pause</text>
+    <text class="controls">VR: Thumbstick Move | Trigger Shoot | B Zapper | A Pause</text>
+  </container>
+</panel>

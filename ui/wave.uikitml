@@ -1,0 +1,9 @@
+<panel>
+  <style>
+    .wave-root { flexDirection: "column"; alignItems: "center"; padding: "8"; backgroundColor: "#000044aa"; borderRadius: "6" }
+    .wave-text { fontSize: "18"; color: "#ff4444"; fontWeight: "bold" }
+  </style>
+  <container class="wave-root">
+    <text class="wave-text" id="waveText"></text>
+  </container>
+</panel>

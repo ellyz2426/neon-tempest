@@ -1,0 +1,15 @@
+<panel>
+  <style>
+    .pause-root { flexDirection: "column"; alignItems: "center"; justifyContent: "center"; width: "300"; padding: "24"; gap: "12"; backgroundColor: "#000033cc"; borderRadius: "12" }
+    .pause-title { fontSize: "24"; color: "#00ffff"; fontWeight: "bold" }
+    .pause-btn { paddingTop: "10"; paddingBottom: "10"; paddingLeft: "24"; paddingRight: "24"; backgroundColor: "#003366"; borderRadius: "8"; cursor: "pointer" }
+    .pause-text { fontSize: "14"; color: "#00ccff"; fontWeight: "bold" }
+    .quit-btn { paddingTop: "8"; paddingBottom: "8"; paddingLeft: "20"; paddingRight: "20"; backgroundColor: "#330000"; borderRadius: "8"; cursor: "pointer" }
+    .quit-text { fontSize: "12"; color: "#ff6666" }
+  </style>
+  <container class="pause-root">
+    <text class="pause-title">⏸ PAUSED</text>
+    <container class="pause-btn" id="resumeBtn"><text class="pause-text">▶ Resume</text></container>
+    <container class="quit-btn" id="quitBtn"><text class="quit-text">✕ Quit to Menu</text></container>
+  </container>
+</panel>
